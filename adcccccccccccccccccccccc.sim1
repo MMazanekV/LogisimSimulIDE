@@ -1,0 +1,169 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Resistor" CircId="Resistor-1" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="16,-180" rotation="90" hflip="1" vflip="1" label="Resistor-1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="100 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-2" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="16,-140" rotation="90" hflip="1" vflip="1" label="Resistor-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="510 Ω" />
+
+<item itemtype="Voltimeter" CircId="Voltimeter-3" mainComp="false" Show_id="false" Show_Val="false" Pos="64,-180" rotation="0" hflip="1" vflip="1" label="Voltimeter-3" idLabPos="-24,-40" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Rail" CircId="Rail-5" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="8,-216" rotation="90" hflip="1" vflip="1" label="Rail-5" idLabPos="-5,-10" labelrot="-90" valLabPos="-12,6" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Ground" CircId="Ground-7" mainComp="false" Show_id="false" Show_Val="false" Pos="16,-104" rotation="0" hflip="1" vflip="1" label="Ground-7" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-8" mainComp="false" Show_id="false" Show_Val="false" Pos="72,-140" rotation="0" hflip="1" vflip="1" label="Ground-8" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Resistor" CircId="Resistor-9" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-312,-188" rotation="0" hflip="1" vflip="1" label="Resistor-9" idLabPos="-16,-24" labelrot="0" valLabPos="-16,5.61349" valLabRot="0" Resistance="300 Ω" />
+
+<item itemtype="Rail" CircId="Rail-10" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-104,-236" rotation="90" hflip="1" vflip="1" label="Rail-10" idLabPos="-5,-10" labelrot="-90" valLabPos="-4.96415,-14.2957" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Resistor" CircId="Resistor-11" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-252,-188" rotation="0" hflip="1" vflip="1" label="Resistor-11" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="10 Ω" />
+
+<item itemtype="Voltimeter" CircId="Voltimeter-12" mainComp="false" Show_id="false" Show_Val="false" Pos="16,0" rotation="0" hflip="1" vflip="1" label="Voltimeter-12" idLabPos="-24,-40" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="opAmp" CircId="opAmp-17" mainComp="false" Show_id="false" Show_Val="false" Pos="-64,32" rotation="360" hflip="1" vflip="1" label="opAmp-17" idLabPos="-16,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Gain="1000" Out_Imped="1e-09 Ω" Power_Pins="false" Switch_Pins="false" Volt_Pos="5 V" Volt_Neg="0 V" />
+
+<item itemtype="Resistor" CircId="Resistor-18" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-52,60" rotation="0" hflip="1" vflip="1" label="Resistor-18" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="1 kΩ" />
+
+<item itemtype="Resistor" CircId="Resistor-19" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-128,60" rotation="0" hflip="1" vflip="1" label="Resistor-19" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="1 kΩ" />
+
+<item itemtype="Ground" CircId="Ground-24" mainComp="false" Show_id="false" Show_Val="false" Pos="24,40" rotation="0" hflip="1" vflip="1" label="Ground-24" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Voltimeter" CircId="Voltimeter-25" mainComp="false" Show_id="false" Show_Val="false" Pos="-200,-268" rotation="0" hflip="1" vflip="1" label="Voltimeter-25" idLabPos="-24,-40" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-28" mainComp="false" Show_id="false" Show_Val="false" Pos="-340,-152" rotation="0" hflip="1" vflip="1" label="Ground-28" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Voltimeter" CircId="Voltimeter-34" mainComp="false" Show_id="false" Show_Val="false" Pos="64,-44" rotation="0" hflip="1" vflip="1" label="Voltimeter-34" idLabPos="-24,-40" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-35" mainComp="false" Show_id="false" Show_Val="false" Pos="72,-4" rotation="0" hflip="1" vflip="1" label="Ground-35" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Voltimeter" CircId="Voltimeter-39" mainComp="false" Show_id="false" Show_Val="false" Pos="-312,-272" rotation="0" hflip="1" vflip="1" label="Voltimeter-39" idLabPos="-24,-40" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="opAmp" CircId="opAmp-46" mainComp="false" Show_id="false" Show_Val="false" Pos="-160,-188" rotation="540" hflip="1" vflip="1" label="opAmp-46" idLabPos="-16,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Gain="1000" Out_Imped="1e-09 Ω" Power_Pins="false" Switch_Pins="false" Volt_Pos="5 V" Volt_Neg="0 V" />
+
+<item itemtype="opAmp" CircId="opAmp-49" mainComp="false" Show_id="false" Show_Val="false" Pos="-468,-312" rotation="360" hflip="1" vflip="1" label="opAmp-49" idLabPos="-16,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Gain="1000" Out_Imped="1e-09 Ω" Power_Pins="false" Switch_Pins="false" Volt_Pos="5 V" Volt_Neg="0 V" />
+
+<item itemtype="Ground" CircId="Ground-51" mainComp="false" Show_id="false" Show_Val="false" Pos="-168,-56" rotation="0" hflip="1" vflip="1" label="Ground-51" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="opAmp" CircId="opAmp-52" mainComp="false" Show_id="false" Show_Val="false" Pos="-256,-64" rotation="360" hflip="1" vflip="1" label="opAmp-52" idLabPos="-16,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Gain="1000" Out_Imped="1e-09 Ω" Power_Pins="false" Switch_Pins="false" Volt_Pos="5 V" Volt_Neg="0 V" />
+
+<item itemtype="Voltimeter" CircId="Voltimeter-54" mainComp="false" Show_id="false" Show_Val="false" Pos="-172,-96" rotation="0" hflip="1" vflip="1" label="Voltimeter-54" idLabPos="-24,-40" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Resistor" CircId="Resistor-55" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-244,-36" rotation="0" hflip="1" vflip="1" label="Resistor-55" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="1 kΩ" />
+
+<item itemtype="Resistor" CircId="Resistor-56" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-320,-36" rotation="0" hflip="1" vflip="1" label="Resistor-56" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="1 kΩ" />
+
+<item itemtype="Ground" CircId="Ground-59" mainComp="false" Show_id="false" Show_Val="false" Pos="-192,-232" rotation="0" hflip="1" vflip="1" label="Ground-59" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Voltimeter" CircId="Voltimeter-61" mainComp="false" Show_id="false" Show_Val="false" Pos="-260,-272" rotation="0" hflip="1" vflip="1" label="Voltimeter-61" idLabPos="-24,-40" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-62" mainComp="false" Show_id="false" Show_Val="false" Pos="-240,-212" rotation="0" hflip="1" vflip="1" label="Ground-62" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Node" CircId="Node-4" mainComp="false" Pos="16,-164" />
+
+<item itemtype="Node" CircId="Node-20" mainComp="false" Pos="-88,60" />
+
+<item itemtype="Node" CircId="Node-40" mainComp="false" Pos="-340,-188" />
+
+<item itemtype="Node" CircId="Node-42" mainComp="false" Pos="-288,-188" />
+
+<item itemtype="Node" CircId="Node-43" mainComp="false" Pos="-20,44" />
+
+<item itemtype="Node" CircId="Node-48" mainComp="false" Pos="-192,-188" />
+
+<item itemtype="Node" CircId="Node-50" mainComp="false" Pos="-280,-36" />
+
+<item itemtype="Node" CircId="Node-53" mainComp="false" Pos="-212,-52" />
+
+<item itemtype="Node" CircId="Node-57" mainComp="false" Pos="-280,-188" />
+
+<item itemtype="Node" CircId="Node-58" mainComp="false" Pos="-220,-188" />
+
+<item itemtype="Node" CircId="Node-63" mainComp="false" Pos="-272,-188" />
+
+<item itemtype="Node" CircId="Node-64" mainComp="false" Pos="-212,-188" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="Resistor-2-lPin" endpinid="Node-4-1" pointList="16,-156,16,-164" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="Voltimeter-3-lPin" endpinid="Node-4-0" pointList="56,-164,16,-164" />
+
+<item itemtype="Connector" uid="Connector-5" startpinid="Node-4-2" endpinid="Resistor-1-rPin" pointList="16,-164,16,-164" />
+
+<item itemtype="Connector" uid="Connector-6" startpinid="Rail-5-outnod" endpinid="Resistor-1-lPin" pointList="8,-200,8,-196,16,-196" />
+
+<item itemtype="Connector" uid="Connector-7" startpinid="Ground-7-Gnd" endpinid="Resistor-2-rPin" pointList="16,-120,16,-124" />
+
+<item itemtype="Connector" uid="Connector-8" startpinid="Ground-8-Gnd" endpinid="Voltimeter-3-rPin" pointList="72,-156,72,-164" />
+
+<item itemtype="Connector" uid="Connector-22" startpinid="Node-20-1" endpinid="opAmp-17-inputInv" pointList="-88,60,-88,40" />
+
+<item itemtype="Connector" uid="Connector-23" startpinid="Resistor-18-lPin" endpinid="Node-20-0" pointList="-68,60,-88,60" />
+
+<item itemtype="Connector" uid="Connector-24" startpinid="Node-20-2" endpinid="Resistor-19-rPin" pointList="-88,60,-112,60" />
+
+<item itemtype="Connector" uid="Connector-34" startpinid="Ground-24-Gnd" endpinid="Voltimeter-12-rPin" pointList="24,24,24,16" />
+
+<item itemtype="Connector" uid="Connector-61" startpinid="Ground-35-Gnd" endpinid="Voltimeter-34-rPin" pointList="72,-20,72,-28" />
+
+<item itemtype="Connector" uid="Connector-74" startpinid="Voltimeter-39-lPin" endpinid="Node-40-1" pointList="-320,-256,-320,-224,-340,-224,-340,-188" />
+
+<item itemtype="Connector" uid="Connector-75" startpinid="Ground-28-Gnd" endpinid="Node-40-0" pointList="-340,-168,-340,-188" />
+
+<item itemtype="Connector" uid="Connector-76" startpinid="Node-40-2" endpinid="Resistor-9-lPin" pointList="-340,-188,-328,-188" />
+
+<item itemtype="Connector" uid="Connector-81" startpinid="Voltimeter-39-rPin" endpinid="Node-42-1" pointList="-304,-256,-304,-188,-288,-188" />
+
+<item itemtype="Connector" uid="Connector-83" startpinid="Node-42-2" endpinid="Resistor-9-rPin" pointList="-288,-188,-296,-188" />
+
+<item itemtype="Connector" uid="Connector-85" startpinid="Node-43-1" endpinid="Voltimeter-12-lPin" pointList="-20,44,8,44,8,16" />
+
+<item itemtype="Connector" uid="Connector-86" startpinid="Resistor-18-rPin" endpinid="Node-43-0" pointList="-36,60,-20,60,-20,44" />
+
+<item itemtype="Connector" uid="Connector-87" startpinid="Node-43-2" endpinid="opAmp-17-output" pointList="-20,44,-20,32,-40,32" />
+
+<item itemtype="Connector" uid="Connector-96" startpinid="Voltimeter-34-lPin" endpinid="Resistor-19-lPin" pointList="56,-28,-168,-28,-168,60,-144,60" />
+
+<item itemtype="Connector" uid="Connector-104" startpinid="Rail-10-outnod" endpinid="opAmp-46-inputNinv" pointList="-104,-220,-104,-180,-136,-180" />
+
+<item itemtype="Connector" uid="Connector-105" startpinid="opAmp-46-inputInv" endpinid="Node-48-1" pointList="-136,-196,-136,-212,-192,-212,-192,-188" />
+
+<item itemtype="Connector" uid="Connector-106" startpinid="opAmp-46-output" endpinid="Node-48-0" pointList="-184,-188,-192,-188" />
+
+<item itemtype="Connector" uid="Connector-108" startpinid="Node-50-1" endpinid="opAmp-52-inputInv" pointList="-280,-36,-280,-56" />
+
+<item itemtype="Connector" uid="Connector-109" startpinid="Node-53-1" endpinid="Voltimeter-54-lPin" pointList="-212,-52,-180,-52,-180,-80" />
+
+<item itemtype="Connector" uid="Connector-110" startpinid="Resistor-55-lPin" endpinid="Node-50-0" pointList="-260,-36,-280,-36" />
+
+<item itemtype="Connector" uid="Connector-111" startpinid="Resistor-55-rPin" endpinid="Node-53-0" pointList="-228,-36,-212,-36,-212,-52" />
+
+<item itemtype="Connector" uid="Connector-112" startpinid="Node-53-2" endpinid="opAmp-52-output" pointList="-212,-52,-212,-64,-232,-64" />
+
+<item itemtype="Connector" uid="Connector-113" startpinid="Ground-51-Gnd" endpinid="Voltimeter-54-rPin" pointList="-168,-72,-168,-80,-164,-80" />
+
+<item itemtype="Connector" uid="Connector-114" startpinid="Node-50-2" endpinid="Resistor-56-rPin" pointList="-280,-36,-304,-36" />
+
+<item itemtype="Connector" uid="Connector-116" startpinid="Resistor-56-lPin" endpinid="Node-57-1" pointList="-336,-36,-336,-120,-280,-120,-280,-188" />
+
+<item itemtype="Connector" uid="Connector-118" startpinid="Node-57-2" endpinid="Node-42-0" pointList="-280,-188,-288,-188" />
+
+<item itemtype="Connector" uid="Connector-119" startpinid="opAmp-52-inputNinv" endpinid="Node-58-1" pointList="-280,-72,-280,-112,-220,-112,-220,-188" />
+
+<item itemtype="Connector" uid="Connector-123" startpinid="Ground-59-Gnd" endpinid="Voltimeter-25-rPin" pointList="-192,-248,-192,-252" />
+
+<item itemtype="Connector" uid="Connector-124" startpinid="Node-58-2" endpinid="Resistor-11-rPin" pointList="-220,-188,-236,-188" />
+
+<item itemtype="Connector" uid="Connector-129" startpinid="Ground-62-Gnd" endpinid="Voltimeter-61-rPin" pointList="-240,-228,-240,-256,-252,-256" />
+
+<item itemtype="Connector" uid="Connector-130" startpinid="Voltimeter-61-lPin" endpinid="Node-63-1" pointList="-268,-256,-272,-256,-272,-188" />
+
+<item itemtype="Connector" uid="Connector-131" startpinid="Resistor-11-lPin" endpinid="Node-63-0" pointList="-268,-188,-272,-188" />
+
+<item itemtype="Connector" uid="Connector-132" startpinid="Node-63-2" endpinid="Node-57-0" pointList="-272,-188,-280,-188" />
+
+<item itemtype="Connector" uid="Connector-133" startpinid="Voltimeter-25-lPin" endpinid="Node-64-1" pointList="-208,-252,-208,-188,-212,-188" />
+
+<item itemtype="Connector" uid="Connector-134" startpinid="Node-48-2" endpinid="Node-64-0" pointList="-192,-188,-212,-188" />
+
+<item itemtype="Connector" uid="Connector-135" startpinid="Node-64-2" endpinid="Node-58-0" pointList="-212,-188,-220,-188" />
+
+</circuit>
